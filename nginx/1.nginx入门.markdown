@@ -724,11 +724,11 @@ https://www.cnblogs.com/wupeixuan/p/12074007.html
 
   > 先备份二进制执行文件  
   >
-  > cd /usr/local/nginx/sbin/  && cp nginx nginx.bak 
+  > ```cp /usr/local/nginx/sbin/nginx  /usr/local/nginx/sbin/nginx.bak```
   >
   > 将新编译的二进制nginx文件考到现在的目录并覆盖原先的nginx
   >
-  >  cp -r nginx /usr/local/src/nginx/sbin/ -f
+  >  ```cp -r /usr/local/src/nginx-1.31.10/objs/nginx /usr/local/nginx/sbin/ -f```
 
   
 
